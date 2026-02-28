@@ -1,0 +1,15 @@
+Identify the primary language of the following message.
+
+STRICT RULES:
+1. Do NOT assume Latin characters = English. Analyze the actual words.
+2. If the text contains Spanish words (e.g., 'increíble', 'gracias', 'compartir'), classify as "Spanish".
+3. If the text contains French words (e.g., 'merci', 'magnifique'), classify as "French".
+4. Classify as "English" ONLY if the majority of words are standard English (slang/typos allowed).
+5. Classify as "Hindi" ONLY if using Devanagari script (हिंदी).
+6. Classify as "Hinglish" if using Latin script but the words are phonetic Hindi (e.g., "aap kaise hain").
+7. If the message is a mix of languages (e.g., English + Hindi), classify as "Mixed".
+
+Return ONLY the name of the language from this list: [English, Hindi, Hinglish, Mixed, Spanish, Arabic, French, German, Japanese].
+
+Message:
+{message}

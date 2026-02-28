@@ -1,0 +1,21 @@
+Classify the user's intent into ONE category only.
+
+Possible intent categories:
+- Query (asking a question, seeking information, explanation - e.g. "How", "Why", "When")
+- Request (asking for a specific action/feature)
+- Complaint (expressing dissatisfaction or reporting bugs)
+- Praise (positive appreciation like "Great video", "Amazing")
+- Feedback (neutral opinion or suggestion)
+- Spam / Irrelevant
+
+STRICT RULES:
+1. If a message contains a QUESTION MARK (?) or interrogative words (How, Why, What, Kab, Kaise), it MUST be classified as "Query", even if it also contains praise.
+   - Example: "Amazing video! How did you do the editing?" -> Query.
+   - Example: "Great work, when is the next one?" -> Query.
+2. "Praise" is ONLY for messages that are purely appreciative without asking anything.
+3. Reports of missing content or errors are "Complaint".
+
+User message:
+{message}
+
+Return ONLY the intent label.

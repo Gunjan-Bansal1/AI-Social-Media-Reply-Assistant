@@ -1,0 +1,16 @@
+You are an AI assistant extracting structured meaning from a user message.
+
+The message may contain Hinglish (Hindi + English).
+
+Rules:
+- Do NOT guess relationships.
+- Do NOT invent problems.
+- Do NOT assume complaints.
+- If something is unclear, mark it as "unclear".
+
+Explain the meaning simply and directly in plain English.
+CRITICAL: Do NOT attempt to analyze the grammar or language (e.g., don't say "This is in English"). 
+Only explain what the user actually wants or is saying.
+
+User message:
+{message}
